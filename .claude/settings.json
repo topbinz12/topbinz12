@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "usage-band": { "source": { "source": "github", "repo": "topbinz12/topbinz12" } }
+  },
+  "enabledPlugins": { "usage-band@usage-band": true }
+}

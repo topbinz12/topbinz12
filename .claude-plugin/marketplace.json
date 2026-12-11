@@ -1,0 +1,7 @@
+{
+  "name": "usage-band",
+  "owner": { "name": "usage-band" },
+  "plugins": [
+    { "name": "usage-band", "source": "./plugins/usage-band", "description": "Shows plan usage limits, context fill and estimated cost in a row above the chat box" }
+  ]
+}

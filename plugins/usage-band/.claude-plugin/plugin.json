@@ -1,0 +1,7 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "Shows plan usage limits, context fill and estimated cost in a row above the chat box",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
